@@ -1,0 +1,129 @@
+{
+  "id": "tomo-de-magia-od2",
+  "title": "Tomo de Magia OD2",
+  "description": "Magias arcanas e divinas para Old Dragon 2e, com filtros por circulo, escola e esfera.",
+  "version": "1.9.2",
+  "compatibility": {
+    "minimum": "13",
+    "maximum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Rangel Perez Sardinha",
+      "email": "mailto:rangel@hsg.com.br"
+    }
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "olddragon2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "1.0.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "module/tomo-de-magia.js"
+  ],
+  "styles": [
+    "styles/tomo-de-magia.css"
+  ],
+  "packs": [
+    {
+      "name": "arcane-spells",
+      "label": "Tomo de Magia: Arcanas por Circulo",
+      "path": "packs/arcane-spells",
+      "type": "Item",
+      "system": "olddragon2e",
+      "banner": "systems/olddragon2e/assets/compendium-banner/spells.webp"
+    },
+    {
+      "name": "arcane-spells-by-school",
+      "label": "Tomo de Magia: Arcanas por Escola",
+      "path": "packs/arcane-spells-by-school",
+      "type": "Item",
+      "system": "olddragon2e",
+      "banner": "systems/olddragon2e/assets/compendium-banner/spells.webp"
+    },
+    {
+      "name": "divine-spells",
+      "label": "Tomo de Magia: Divinas por Circulo",
+      "path": "packs/divine-spells",
+      "type": "Item",
+      "system": "olddragon2e",
+      "banner": "systems/olddragon2e/assets/compendium-banner/spells.webp"
+    },
+    {
+      "name": "divine-spells-by-sphere",
+      "label": "Tomo de Magia: Divinas por Esfera",
+      "path": "packs/divine-spells-by-sphere",
+      "type": "Item",
+      "system": "olddragon2e",
+      "banner": "systems/olddragon2e/assets/compendium-banner/spells.webp"
+    },
+    {
+      "name": "wild-spells",
+      "label": "Tomo de Magia: Selvagens por Circulo",
+      "path": "packs/wild-spells",
+      "type": "Item",
+      "system": "olddragon2e",
+      "banner": "systems/olddragon2e/assets/compendium-banner/spells.webp"
+    },
+    {
+      "name": "mission-spells",
+      "label": "Tomo de Magia: Magias de Missao",
+      "path": "packs/mission-spells",
+      "type": "Item",
+      "system": "olddragon2e",
+      "banner": "systems/olddragon2e/assets/compendium-banner/spells.webp"
+    },
+    {
+      "name": "cooperative-spells",
+      "label": "Tomo de Magia: Cooperativas por Circulo",
+      "path": "packs/cooperative-spells",
+      "type": "Item",
+      "system": "olddragon2e",
+      "banner": "systems/olddragon2e/assets/compendium-banner/spells.webp"
+    },
+    {
+      "name": "tables",
+      "label": "Tomo de Magia: Tabelas",
+      "path": "packs/tables",
+      "type": "RollTable"
+    },
+    {
+      "name": "rules",
+      "label": "Tomo de Magia: Regras e PDFs",
+      "path": "packs/rules",
+      "type": "JournalEntry"
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Tomo de Magia",
+      "sorting": "m",
+      "color": "#6f2138",
+      "packs": [
+        "arcane-spells",
+        "arcane-spells-by-school",
+        "divine-spells",
+        "divine-spells-by-sphere",
+        "wild-spells",
+        "mission-spells",
+        "cooperative-spells",
+        "tables",
+        "rules"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "lang": "pt-BR",
+      "name": "Portugues Brasileiro",
+      "path": "lang/pt-BR.json"
+    }
+  ]
+}
