@@ -3,6 +3,9 @@
   "title": "Tomo de Magia OD2",
   "description": "Magias arcanas e divinas para Old Dragon 2e, com filtros por circulo, escola e esfera.",
   "version": "1.9.2",
+  "url": "https://github.com/rangelsardinha/tomo-de-magia-od2",
+  "manifest": "https://github.com/rangelsardinha/tomo-de-magia-od2/releases/latest/download/module.json",
+  "download": "https://github.com/rangelsardinha/tomo-de-magia-od2/releases/download/v1.9.2/tomo-de-magia-od2.zip",
   "compatibility": {
     "minimum": "13",
     "maximum": "14",
