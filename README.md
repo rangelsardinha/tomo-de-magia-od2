@@ -58,3 +58,9 @@ As magias sao criadas como itens `spell` do OD2, usando `system.arcane` ou `syst
 - `elemental`
 - `selvagem`
 - `darkSun`
+
+## Licenciamento e conformidade com o SRD
+
+Este módulo está em conformidade com o Documento de Referência do Sistema (SRD) do **Old Dragon 2ª Edição** e observa as diretrizes oficiais de uso e licenciamento publicadas pela Buró Editora.
+
+Para conhecer os termos, as permissões e as condições aplicáveis à criação de conteúdo compatível com Old Dragon, consulte a página oficial de [Licenciamento do Old Dragon](https://olddragon.com.br/licenciamento).
